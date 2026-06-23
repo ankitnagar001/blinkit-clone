@@ -10,7 +10,7 @@ export default function ResponsiveCart({ img, title, price , gram }) {
         {/* img-content */}
 
         <div className='w-44.75 h-34  overflow-hidden flex justify-center  items-center m-auto '>
-          <img width={"80%"} height={"80%"} src={img} alt="" />
+          <img width={"75%"} height={"75%"} src={img} alt="" />
         </div>
         {/* Min content */}
 
