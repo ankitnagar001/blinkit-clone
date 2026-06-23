@@ -20,7 +20,7 @@ export default function Responsivesection({ item, title }) {
 
       <Swiper
         slidesPerView={2}
-        spaceBetween={80}
+        spaceBetween={20}
         freeMode={true}
         navigation={true}
         modules={[FreeMode, Navigation]}
@@ -47,7 +47,7 @@ export default function Responsivesection({ item, title }) {
 
             1280:{
               slidesPerView: 6,
-              spaceBetween: 40,
+              spaceBetween: 5,
             }
 
           }}

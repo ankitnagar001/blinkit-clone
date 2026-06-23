@@ -6,10 +6,10 @@ export default function ResponsiveCart({ img, title, price , gram }) {
 
   return (
     <>
-      <div className='w-50 h-75 shadow inset-shadow-2xs mx-auto my-5 rounded-lg border-[red]'>
+      <div className='w-45 h-75 shadow inset-shadow-2xs mx-auto my-5 rounded-lg border-[red]'>
         {/* img-content */}
 
-        <div className='w-44.75 h-34  overflow-hidden flex justify-center items-center m-auto '>
+        <div className='w-44.75 h-34  overflow-hidden flex justify-center  items-center m-auto '>
           <img width={"80%"} height={"80%"} src={img} alt="" />
         </div>
         {/* Min content */}
